@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>дз</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <section>
+      <div class="block">
+        <form>
+          <fieldset>
+            <b>Ваши личные данные</b>
+            <label>
+              <p>Ваше имя</p>
+            </label>
+            <input type="text" name="name" placeholder="Имя" required />
+            <label>
+              <p>Ваш возраст</p>
+              <input
+                type="number"
+                inputmode="numeric"
+                placeholder="Возраст"
+                required
+                name="age"
+              />
+            </label>
+            <label>
+              <p>Ваш номер телефона</p>
+              <input
+                type="tel"
+                placeholder="Номер телефона"
+                inputmode="tel"
+                required
+                name="phone"
+              />
+            </label>
+            <label>
+              <p>Ваша почта</p>
+              <input type="email" name="email" placeholder="Почта" required />
+            </label>
+            <label>
+              <p>Сообщение</p>
+              <textarea
+                name="message"
+                placeholder="Сообщение"
+                required
+              ></textarea>
+            </label>
+          </fieldset>
+          <fieldset>
+            <label>
+              <input
+                class="input"
+                type="checkbox"
+                name="agreed"
+                required
+                value="agreed"
+              />
+              Я принимаю правила
+            </label>
+            <label>
+              <button class="button">Отправить</button>
+            </label>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </body>
+</html>
