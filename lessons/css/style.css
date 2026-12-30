@@ -39,12 +39,12 @@ textarea {
 }
 
 
-input[type="checkbox"] {
-    display: inline-block !important; 
+.input {
+    display: inline-block ; 
     vertical-align: middle;
     margin-right: 6px;
-    width: auto !important; 
-    padding: 0 !important;
+    width: auto ; 
+    padding: 0 ;
 }
 
 
